@@ -1,0 +1,1 @@
+This is a basic little game made by a single dev who is just trying to have fun in the game making industry! in this game the main goal is to kill as many zombies as possible without dying!
